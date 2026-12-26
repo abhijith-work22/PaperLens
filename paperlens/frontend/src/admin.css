@@ -1,0 +1,122 @@
+.adminPage {
+  width: min(1000px, 92%);
+  padding-top: 4vh;
+  overflow-wrap: anywhere;
+}
+.adminPage nav,
+.adminActions,
+.adminSearch,
+.adminRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.adminPage nav {
+  margin: 22px 0;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+  gap: 2px;
+}
+.adminPage nav button[aria-pressed="true"] {
+  background: var(--rail);
+  color: var(--accent);
+}
+.adminPage h2 {
+  font-size: 25px;
+  margin-bottom: 14px;
+}
+.adminPage p,
+.adminPage small {
+  color: var(--muted);
+  line-height: 1.7;
+}
+.adminPage [role="status"]:not(:empty) {
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+.adminCards,
+.adminPanels {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.adminPanels {
+  grid-template-columns: 1fr 1fr;
+}
+.adminPage section,
+.adminRow {
+  padding: 22px;
+}
+.adminCards svg,
+.adminPage [role="alert"] {
+  color: var(--accent);
+}
+.adminCards strong {
+  display: block;
+  margin: 12px 0 2px;
+  font: 34px var(--serif);
+}
+.adminBar {
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  text-transform: capitalize;
+}
+.adminBar div,
+.adminBar i {
+  display: block;
+  border-radius: 10px;
+  background: var(--rail);
+  height: 9px;
+}
+.adminBar i {
+  background: var(--accent);
+}
+.adminSearch {
+  margin-bottom: 12px;
+}
+.adminSearch input {
+  flex: 1;
+  min-width: 150px;
+}
+.adminSearch select {
+  width: auto;
+  text-transform: capitalize;
+}
+.adminRow {
+  margin-top: 12px;
+  justify-content: space-between;
+}
+.adminActions button {
+  border: 1px solid var(--line);
+  padding: 8px 11px;
+}
+.adminActions .danger {
+  color: #b43d28;
+}
+.dark .adminActions .danger {
+  color: #ff987e;
+}
+@media (max-width: 850px) {
+  .adminCards {
+    grid-template-columns: 1fr 1fr;
+  }
+  .adminPanels {
+    grid-template-columns: 1fr;
+  }
+  .adminPage section,
+  .adminRow {
+    padding: 15px;
+  }
+  .adminPage nav button {
+    padding: 8px;
+    font-size: 13px;
+  }
+  .adminCards strong {
+    font-size: 26px;
+  }
+}
